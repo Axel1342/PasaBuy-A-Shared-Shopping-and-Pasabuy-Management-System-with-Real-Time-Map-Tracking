@@ -1,0 +1,2 @@
+# PasaBuy-A-Shared-Shopping-and-Pasabuy-Management-System-with-Real-Time-Map-Tracking
+PasaBuy is a web-based platform that connects shopping runners with customers through organized shared shopping trips. It allows users to submit product requests, track orders, monitor payments, and view the runner's real-time location through an interactive map, making the Filipino pasabuy experience more convenient and efficient.

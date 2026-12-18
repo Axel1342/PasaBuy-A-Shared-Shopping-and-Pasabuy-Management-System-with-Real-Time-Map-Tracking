@@ -1,0 +1,96 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PasaBuy | Home</title>
+    <link rel="stylesheet" href="{% static 'orders/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo">Pasa<span>Buy.</span></a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+    </div>
+
+    <a href="/about/" class="nav-button">Learn More</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">YOUR SHOPPING, SIMPLIFIED</span>
+
+        <h1>Shopping together.<br>
+            <span>Made easier.</span>
+        </h1>
+
+        <p>
+            Discover a smarter way to manage shared shopping
+            and pasabuy requests. Connect with others and
+            make every shopping trip convenient.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/about/" class="primary-btn">Explore PasaBuy →</a>
+            <a href="#features" class="secondary-btn">Discover More</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="shopping-card">
+            <div class="shopping-icon">🛍️</div>
+            <h2>Shop Smarter.</h2>
+            <p>Everything you need in one place.</p>
+            <div class="shopping-line"></div>
+            <div class="shopping-line short"></div>
+            <div class="shopping-status">Shopping made simple ✓</div>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <div class="section-heading">
+        <span class="tag">WHAT WE OFFER</span>
+        <h2>Shopping made convenient.</h2>
+        <p>Everything you need to make shared shopping easier.</p>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <div class="feature-icon">🛒</div>
+            <h3>Shared Shopping</h3>
+            <p>Organize shopping needs and make group purchases easier.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <h3>Pasabuy Management</h3>
+            <p>Keep track of pasabuy requests and shopping orders.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📍</div>
+            <h3>Real-Time Tracking</h3>
+            <p>Make shopping coordination more convenient with map tracking.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Ready to make shopping easier?</h2>
+    <p>Experience a more organized way to shop together.</p>
+    <a href="/about/" class="primary-btn">About PasaBuy →</a>
+</section>
+
+<footer>
+    <a href="/" class="logo">Pasa<span>Buy.</span></a>
+    <p>© 2026 PasaBuy. Shared shopping made simple.</p>
+</footer>
+
+</body>
+</html>
